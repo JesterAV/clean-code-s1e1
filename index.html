@@ -7,57 +7,57 @@
   <link rel="stylesheet" href="style.css">
   <title>Todo App</title>
 </head>
-<body class="todo-main">
-  <header class="info-container">
-    <img class="info-img" src="./eisenhower-matrix.jpg" alt="header-image">
-    <a class="more-inf" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
+<body class="todo">
+  <header class="todo__header">
+    <img class="todo__header-img" src="./eisenhower-matrix.jpg" alt="header-image">
+    <a class="todo__header-link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
   </header>
     
-  <main class="main-container">
-    <section id="add-element-section">
-      <label class="new-task-label" for="new-task">Add Item</label>
-      <div class="task-wrapper">
-        <input id="new-task" class="text-input input task" type="text">
-        <button class="btn-add btn">Add</button>
+  <main class="todo__main">
+    <section id="add-element-section" class="todo__add-section">
+      <label class="todo__add-label" for="new-task">Add Item</label>
+      <div class="todo__input-wrapper">
+        <input id="new-task" class="todo__input todo__input_text todo__input_task" type="text">
+        <button class="todo__btn todo__btn_add">Add</button>
       </div>
     </section>
 
-    <section>  
-      <h2 class="todo-title">Todo</h2>
+    <section class="todo__tasks-section">  
+      <h2 class="todo__section-title">Todo</h2>
 
-      <ul id="incomplete-tasks" class="tasks-list">
-        <li class="list-item">
-          <input type="checkbox" class="checkbox-input">
-          <label class="task label">Pay Bills</label>
-          <input type="text" class="text-input input task">
-          <button class="btn-edit btn">Edit</button>
-          <button class="btn-delete btn">
-            <img class="remove-img" src="./remove.svg" alt="button-remove-image">
+      <ul id="incomplete-tasks" class="todo__tasks-list">
+        <li class="todo__tasks-list-item">
+          <input type="checkbox" class="todo__input todo__input_checkbox">
+          <label class="todo__task-label todo__task-label_task">Pay Bills</label>
+          <input type="text" class="todo__input todo__input_text todo__input_task">
+          <button class="todo__btn todo__btn_edit">Edit</button>
+          <button class="todo__btn todo__btn_delete">
+            <img class="todo__remove-img" src="./remove.svg" alt="button-remove-image">
           </button>
         </li>  
-        <li class="list-item edit-mode">
-          <input type="checkbox" class="checkbox-input input">
-          <label class="task label">Go Shopping</label>
-          <input type="text" value="Go Shopping" class="text-input input task">
-          <button class="btn-edit btn">Save</button>
-          <button class="btn-delete btn">
-            <img class="remove-img" src="./remove.svg" alt="button-remove-image">
+        <li class="todo__tasks-list-item todo__tasks-list-item_edit-mode">
+          <input type="checkbox" class="todo__input todo__input_checkbox">
+          <label class="todo__task-label todo__task-label_task">Go Shopping</label>
+          <input type="text" value="Go Shopping" class="todo__input todo__input_text todo__input_task">
+          <button class="todo__btn todo__btn_edit">Save</button>
+          <button class="todo__btn todo__btn_delete">
+            <img class="todo__remove-img" src="./remove.svg" alt="button-remove-image">
           </button>
         </li>
       </ul>
     </section>
 
-    <section>
-      <h2 class="todo-title">Completed</h2>
+    <section class="todo__task-complete-section">
+      <h2 class="todo__section-title">Completed</h2>
       
-      <ul id="completed-tasks" class="tasks-list">
-        <li class="list-item">
-          <input class="checkbox-input input" type="checkbox" checked>
-          <label class="task label">See the Doctor</label>
-          <input type="text" class="text-input input task">
-          <button class="btn-edit btn">Edit</button>
-          <button class="btn-delete btn">
-            <img class="remove-img" src="./remove.svg" alt="button-remove-image">
+      <ul id="completed-tasks" class="todo__tasks-list">
+        <li class="todo__tasks-list-item">
+          <input class="todo__input todo__input_checkbox" type="checkbox" checked>
+          <label class="todo__task-label todo__task-label_task">See the Doctor</label>
+          <input type="text" class="todo__input todo__input_text todo__input_task">
+          <button class="todo__btn todo__btn_edit">Edit</button>
+          <button class="todo__btn todo__btn_delete">
+            <img class="todo__remove-img" src="./remove.svg" alt="button-remove-image">
           </button>
         </li>
       </ul>
